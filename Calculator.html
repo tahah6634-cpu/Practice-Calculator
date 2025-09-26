@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  </head>
+  <body>
+       <link rel="stylesheet" href="Calculator.css">
+    <script src="Calculator.js"></script>
+    </head>
+<body background="bg.jpg">
+    
+    <marquee behavior="" direction="">This Is My First Calculator Project</marquee>
+
+    <div class="main">
+    
+    <div">
+        <input id="result" class="result" type="text" placeholder="0" disabled>
+    <div>
+        <button class="Clear" onclick="clearResult()">AC</button>
+        <button class="SBTN">()</button>
+        <button class="SBTN">%</button>
+    </div>
+    <div>
+        <button class="button" onclick="getNumber('7')">7</button>
+        <button class="button" onclick="getNumber('8')">8</button>
+        <button class="button" onclick="getNumber('9')">9</button>
+        <button class="SBTN" onclick="getNumber('*')">X</button>
+    </div>
+    <div>
+        <button class="button" onclick="getNumber('4')">4</button>
+        <button class="button" onclick="getNumber('5')">5</button>
+        <button class="button" onclick="getNumber('6')">6</button>
+        <button class="SBTN" onclick="getNumber('-')">-</button>
+    </div>
+    <div>
+        <button class="button" onclick="getNumber('1')">1</button>
+        <button class="button" onclick="getNumber('2')">2</button>
+        <button class="button" onclick="getNumber('3')">3</button>
+        <button class="SBTN" onclick="getNumber('+')">+</button>
+    </div>
+    <div>
+        <button class="button" onclick="getNumber('0')">0</button>
+        <button class="button" onclick="getNumber('.')">.</button>
+        <button class="SBTN">DEL</button> 
+        <button class="E" onclick="getResult()">=</button>
+    </div>
+</div>
+</div>
+
+
+
+
+
+      
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  </body>
+</html>
